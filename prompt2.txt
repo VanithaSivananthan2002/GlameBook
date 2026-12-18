@@ -1,0 +1,22 @@
+My GlamBook React Native Expo SDK 52 application now bundles successfully, but it crashes with this error:
+
+`(NOBRIDGE) ERROR SyntaxError: 172995:73: Invalid regular expression: Invalid flags`
+
+Also, Metro displays:
+
+`ENOENT: no such file or directory, open '...mobile\unknown'`
+
+Please investigate and fix the issue.
+
+Requirements:
+1. Inspect all JavaScript and TypeScript files inside the mobile folder.
+2. Find invalid regular expressions, especially incorrect regex flags and malformed regex literals.
+3. Check validation functions, input fields, email validation, phone number validation, and navigation code.
+4. Check Expo Router and dependencies for compatibility with Expo SDK 52.
+5. Fix the actual source of the syntax error.
+6. Do not blindly replace or remove regular expressions.
+7. Do not downgrade or upgrade Expo SDK.
+8. Preserve all existing screens, designs, features, and functionality.
+9. Run the appropriate checks and confirm the application can load on Android.
+
+Explain which file caused the problem and what you changed.

@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "GlamBook",
+    "slug": "glambook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "glambook",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F3ECE8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "lk.glambook.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "GlamBook needs camera access to upload artist portfolios and profile photos.",
+        "NSPhotoLibraryUsageDescription": "GlamBook needs photo library access to upload artist portfolios and profile photos."
+      }
+    },
+    "android": {
+      "package": "lk.glambook.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F3ECE8"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#C77D8A"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow GlamBook to access your photos to upload beauty portfolios and profile pictures."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
